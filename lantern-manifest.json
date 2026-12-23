@@ -4,13 +4,13 @@
     {
       "name": "Lantern",
       "asset": "Lantern.ipa",
-      "sha256": "46799a19bf925b7d4333908687e0bc77c5443b4c7e516cf25c1becc0346ee0b0",
+      "sha256": "59ad4ead30120ad83a7f9a5e966dac1d2741087e8c2ee6bbcd457be89fde8975",
       "bundleID": "com.lantern.installer"
     },
     {
       "name": "Lantern Helper",
       "asset": "LanternHelper.ipa",
-      "sha256": "24cb928dcf3319f306eea79df0974bf24e0a7f7c9904bd88f7df2bad11e158cb",
+      "sha256": "a7c968502521bf5c04377825c17ad29364f150457cd5503faa4c4a0f44f9e9f8",
       "bundleID": "com.lantern.helper",
       "targetBundleID": "com.apple.tips"
     }
