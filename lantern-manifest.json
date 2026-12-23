@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "apps": [
+    {
+      "name": "Lantern",
+      "asset": "Lantern.ipa",
+      "sha256": "9411f31b4694d386978bb8edcfbc1e584252034d9c165af50e76ae1b1450f513",
+      "bundleID": "com.lantern.installer"
+    },
+    {
+      "name": "Lantern Helper",
+      "asset": "LanternHelper.ipa",
+      "sha256": "fcb51b4815891147200a839bbf940bb28b772b7f3731646ca2eb7269e11ab805",
+      "bundleID": "com.lantern.helper",
+      "targetBundleID": "com.apple.tips"
+    }
+  ]
+}
